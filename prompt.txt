@@ -1,0 +1,22 @@
+1. Create a playwright python skeleton script using sync API.
+   include browser setup, navigation and  JSON output writing in it
+
+2. now that i  have a playwright python scraper skeleton ready
+   how do I click a navigation link that contains Nepali text like "मनोरञ्जन" using Playwright locators?
+
+3. i am trying to get original image url from the article
+   modify it so that i get original image url instead of thumbnail.
+
+4. i am trying to get author and category from the article
+   modify it to get author and category..
+   "error...Pasted here"
+
+5. instead of going to cartoon page "कार्टुन" page directly
+   extract image url, title and author from the home page
+   "page.locator('div.cartoon-section')" 
+
+6. Add safe handling so the scraper doesn't crash if an element
+   is missing.
+
+
+
